@@ -1,0 +1,25 @@
+{
+  "name": "@id1man23/cypress-action-capture",
+  "version": "0.1.4",
+  "description": "Cypress action capture plugin with configurable selectors and request filters.",
+  "type": "module",
+  "files": [
+    "src"
+  ],
+  "exports": {
+    "./support": "./src/support/index.js",
+    "./node": "./src/node/registerActionCaptureTasks.cjs"
+  },
+  "peerDependencies": {
+    "cypress": ">=13"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/id1man23/cypress-action-capture.git"
+  },
+  "bugs": {
+    "url": "https://github.com/id1man23/cypress-action-capture/issues"
+  },
+  "homepage": "https://github.com/id1man23/cypress-action-capture#readme"
+}
